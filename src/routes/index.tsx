@@ -275,7 +275,7 @@ function SectionHeader({
       className={`reveal mx-auto max-w-2xl ${align === "center" ? "text-center" : "text-left"}`}
     >
       {eyebrow && (
-        <span className="inline-flex items-center gap-2 rounded-full bg-primary-soft px-3 py-1 text-xs font-semibold text-ink">
+        <span className="inline-flex items-center gap-2 rounded-full bg-primary-soft px-3 py-1 text-lg font-semibold text-ink">
           {eyebrow}
         </span>
       )}
