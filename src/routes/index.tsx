@@ -484,8 +484,8 @@ function Products() {
       <div className="mx-auto max-w-7xl px-4">
         <SectionHeader
           eyebrow="আমাদের পণ্যসমূহ"
-          title="অর্থবহ খেলার একটি সম্পূর্ণ ইকোসিস্টেম"
-          desc="প্রতিটি KIDSPARE পণ্য তৈরি হয়েছে একটি স্পষ্ট শেখার লক্ষ্যে — মনোযোগ, যুক্তি, সৃজনশীলতা ও আত্মবিশ্বাসের বিকাশে।"
+          title=" "
+          desc=" "
         />
 
         <div className="mt-16 space-y-10">
