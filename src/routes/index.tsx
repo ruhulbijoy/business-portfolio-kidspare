@@ -684,7 +684,7 @@ function Founders() {
   return (
     <section id="founders" className="bg-primary-soft/40 py-24 md:py-32">
       <div className="mx-auto max-w-7xl px-4">
-        <SectionHeader eyebrow="টিম" title="সহ-প্রতিষ্ঠাতারা" />
+        <SectionHeader eyebrow="টিম" title="কো-ফাউন্ডার&nbsp;" />
         <div className="mt-14 grid gap-6 md:grid-cols-2">
           {founders.map((f) => (
             <div
