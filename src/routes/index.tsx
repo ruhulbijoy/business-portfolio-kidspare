@@ -661,7 +661,7 @@ function Skills() {
         <SectionHeader
           eyebrow="শিশুর বিকাশ"
           title="শিশুরা কী শিখে"
-          desc="প্রতিটি KIDSPARE অভিজ্ঞতা শিশুর মধ্যে গড়ে তোলে এই মৌলিক দক্ষতাগুলো।"
+          desc="KIDSPARE এর প্রতিটি প্রডাক্ট শিশুর মধ্যে গড়ে তোলে এই মৌলিক দক্ষতাগুলো।"
         />
         <div className="mt-14 grid gap-4 sm:grid-cols-2 md:grid-cols-4">
           {items.map((s, i) => (
