@@ -74,7 +74,7 @@ function Logo({ className = "" }: { className?: string }) {
       <img
         src={kidspareLogo.url}
         alt="KIDSPARE"
-        className="h-10 w-auto object-contain"
+        className="h-12 w-auto object-contain"
       />
     </a>
   );
