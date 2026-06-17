@@ -11,6 +11,9 @@ import spaceExplorer from "@/assets/space-explorer.png.asset.json";
 import walkingRobot from "@/assets/walking-robot.png.asset.json";
 import blocks from "@/assets/blocks.png.asset.json";
 import bijoy from "@/assets/bijoy.jpg.asset.json";
+import muhir from "@/assets/muhir.png.asset.json";
+import kidspareLogo from "@/assets/kidspare-logo.png.asset.json";
+import puzzleBook from "@/assets/puzzle-book.png.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -68,12 +71,11 @@ function useReveal() {
 function Logo({ className = "" }: { className?: string }) {
   return (
     <a href="#hero" className={`flex items-center gap-2 ${className}`} aria-label="KIDSPARE">
-      <span className="grid h-9 w-9 place-items-center rounded-xl bg-ink text-primary-soft font-display text-lg font-bold shadow-soft">
-        K
-      </span>
-      <span className="font-display text-lg font-bold tracking-tight text-ink">
-        KIDSPARE
-      </span>
+      <img
+        src={kidspareLogo.url}
+        alt="KIDSPARE"
+        className="h-10 w-auto object-contain"
+      />
     </a>
   );
 }
@@ -468,10 +470,11 @@ const PRODUCTS = [
     badges: ["৫+ বছর", "120 পিস", "STEM Learning"],
   },
   {
-    name: "KIDSPARE Puzzle Book 1",
-    status: "Coming Soon",
+    name: "কিডস্পেয়ার পাজল বুক",
+    status: "Launching Soon",
+    image: puzzleBook.url,
     description:
-      "পাজল, লজিক্যাল চিন্তা এবং সমস্যা সমাধানের দক্ষতা বাড়ানোর জন্য তৈরি অ্যাক্টিভিটি বই।",
+      "ছবি পাজল, সংখ্যা ধাঁধা, মেজ ধাঁধা ও শব্দ খেলা — বুদ্ধি, মজা আর শেখার অসাধারণ এক বই।",
   },
 ];
 
@@ -604,19 +607,34 @@ function Products() {
           </article>
 
           {/* Product 4 Coming soon */}
-          <article className="reveal relative overflow-hidden rounded-3xl border-2 border-dashed border-primary p-8 md:p-12">
-            <div className="flex flex-wrap items-center justify-between gap-6">
-              <div>
-                <span className="inline-block rounded-full bg-ink px-3 py-1 text-xs font-semibold text-primary-soft">
-                  Coming Soon
-                </span>
-                <h3 className="mt-3 font-display text-2xl font-bold text-ink md:text-3xl">
-                  {PRODUCTS[3].name}
-                </h3>
-                <p className="mt-3 max-w-xl text-ink-soft">{PRODUCTS[3].description}</p>
+          <article className="reveal grid items-center gap-8 overflow-hidden rounded-3xl bg-card p-6 shadow-soft md:grid-cols-12 md:gap-12 md:p-10">
+            <div className="md:col-span-6 order-2 md:order-1">
+              <span className="inline-block rounded-full bg-ink px-3 py-1 text-xs font-semibold text-primary-soft">
+                পণ্য ০৪ · Launching Soon
+              </span>
+              <h3 className="mt-3 font-display text-2xl font-bold text-ink md:text-3xl">
+                {PRODUCTS[3].name}
+              </h3>
+              <p className="mt-3 max-w-xl text-ink-soft">{PRODUCTS[3].description}</p>
+              <div className="mt-5 flex flex-wrap gap-2">
+                {["ছবি পাজল", "সংখ্যা ধাঁধা", "মেজ ধাঁধা", "শব্দ খেলা"].map((b) => (
+                  <span
+                    key={b}
+                    className="rounded-full border border-border bg-background px-3 py-1.5 text-xs font-medium text-ink-soft"
+                  >
+                    {b}
+                  </span>
+                ))}
               </div>
-              <div className="grid h-24 w-24 place-items-center rounded-2xl bg-mint font-display text-3xl font-bold text-ink shadow-soft">
-                ✎
+            </div>
+            <div className="md:col-span-6 order-1 md:order-2">
+              <div className="aspect-[4/5] overflow-hidden rounded-3xl bg-mint shadow-glow">
+                <img
+                  src={PRODUCTS[3].image}
+                  alt={PRODUCTS[3].name}
+                  className="float-slow h-full w-full object-cover"
+                  loading="lazy"
+                />
               </div>
             </div>
           </article>
@@ -677,7 +695,7 @@ function Founders() {
     {
       name: "Md. Muhir Uddin",
       designation: "Co-Founder",
-      image: null,
+      image: muhir.url,
       bio: "KIDSPARE-এর অপারেশন, প্রোডাক্ট এবং সিস্টেম ডেভেলপমেন্ট পরিচালনা করেন।",
     },
   ];
