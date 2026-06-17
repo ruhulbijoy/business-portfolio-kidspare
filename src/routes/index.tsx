@@ -42,7 +42,7 @@ const NAV = [
   { id: "about", label: "আমাদের সম্পর্কে" },
   { id: "products", label: "আমাদের পণ্য" },
   { id: "skills", label: "শিশুর বিকাশ" },
-  { id: "founders", label: "সহ-প্রতিষ্ঠাতা" },
+  { id: "founders", label: "কো-ফাউন্ডার&nbsp;" },
   { id: "contact", label: "যোগাযোগ" },
 ];
 
@@ -448,7 +448,7 @@ const PRODUCTS = [
     benefits: ["Concentration", "Hand-Eye Coordination", "Patience", "Screen-Free Engagement"],
   },
   {
-    name: "খুদে বিজ্ঞানী STEM এক্সপেরিমেন্ট কিট",
+    name: "খুদে বিজ্ঞানী সাইন্স এক্সপেরিমেন্ট কিট",
     image: stemKit.url,
     description: "৬টি মজার বিজ্ঞানভিত্তিক প্রজেক্টের মাধ্যমে STEM শেখার হাতে-কলমে অভিজ্ঞতা।",
     experiments: [
@@ -465,7 +465,7 @@ const PRODUCTS = [
     image: blocks.url,
     description:
       "শিশুদের সৃজনশীলতা, গঠনমূলক চিন্তা ও সমস্যা সমাধানের দক্ষতা বাড়াতে সহায়ক।",
-    badges: ["3+ বছর", "120 পিস", "STEM Learning"],
+    badges: ["৫+ বছর", "120 পিস", "STEM Learning"],
   },
   {
     name: "KIDSPARE Puzzle Book 1",
@@ -684,7 +684,7 @@ function Founders() {
   return (
     <section id="founders" className="bg-primary-soft/40 py-24 md:py-32">
       <div className="mx-auto max-w-7xl px-4">
-        <SectionHeader eyebrow="টিম" title="সহ-প্রতিষ্ঠাতারা" />
+        <SectionHeader eyebrow="টিম" title="কো-ফাউন্ডার&nbsp;" />
         <div className="mt-14 grid gap-6 md:grid-cols-2">
           {founders.map((f) => (
             <div
