@@ -180,7 +180,7 @@ function Hero() {
             ও আত্মবিশ্বাস
           </h1>
           <p className="reveal mt-6 max-w-xl text-base leading-relaxed text-ink-soft sm:text-lg">
-            KIDSPARE এমন সব শিক্ষামূলক গেম, STEM কিট এবং অ্যাক্টিভিটি তৈরি করে যা শিশুদের মনোযোগ,
+            KIDSPARE এমন সব শিক্ষামূলক গেম, সাইন্স এক্সপেরিমেন্ট কিট এবং অ্যাক্টিভিটি বুক তৈরি করে যা শিশুদের মনোযোগ,
             যুক্তি, সৃজনশীলতা এবং আত্মবিশ্বাস গড়ে তুলতে সাহায্য করে।
           </p>
           <div className="reveal mt-8 flex flex-wrap items-center gap-3">
