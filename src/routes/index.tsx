@@ -42,7 +42,7 @@ const NAV = [
   { id: "about", label: "আমাদের সম্পর্কে" },
   { id: "products", label: "আমাদের পণ্য" },
   { id: "skills", label: "শিশুর বিকাশ" },
-  { id: "founders", label: "সহ-প্রতিষ্ঠাতা" },
+  { id: "founders", label: "কো-ফাউন্ডার&nbsp;" },
   { id: "contact", label: "যোগাযোগ" },
 ];
 
