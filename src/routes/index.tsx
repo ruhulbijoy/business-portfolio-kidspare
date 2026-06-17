@@ -448,7 +448,7 @@ const PRODUCTS = [
     benefits: ["Concentration", "Hand-Eye Coordination", "Patience", "Screen-Free Engagement"],
   },
   {
-    name: "খুদে বিজ্ঞানী STEM এক্সপেরিমেন্ট কিট",
+    name: "খুদে বিজ্ঞানী সাইন্স এক্সপেরিমেন্ট কিট",
     image: stemKit.url,
     description: "৬টি মজার বিজ্ঞানভিত্তিক প্রজেক্টের মাধ্যমে STEM শেখার হাতে-কলমে অভিজ্ঞতা।",
     experiments: [
@@ -465,7 +465,7 @@ const PRODUCTS = [
     image: blocks.url,
     description:
       "শিশুদের সৃজনশীলতা, গঠনমূলক চিন্তা ও সমস্যা সমাধানের দক্ষতা বাড়াতে সহায়ক।",
-    badges: ["3+ বছর", "120 পিস", "STEM Learning"],
+    badges: ["৫+ বছর", "120 পিস", "STEM Learning"],
   },
   {
     name: "KIDSPARE Puzzle Book 1",
