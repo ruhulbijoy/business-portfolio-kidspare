@@ -45,7 +45,7 @@ const NAV = [
   { id: "about", label: "আমাদের সম্পর্কে" },
   { id: "products", label: "আমাদের পণ্য" },
   { id: "skills", label: "শিশুর বিকাশ" },
-  { id: "founders", label: "&nbsp;" },
+  { id: "founders", label: "টিম মেম্বার" },
   { id: "contact", label: "যোগাযোগ" },
 ];
 
