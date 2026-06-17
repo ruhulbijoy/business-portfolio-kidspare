@@ -12,7 +12,7 @@ import walkingRobot from "@/assets/walking-robot.png.asset.json";
 import blocks from "@/assets/blocks.png.asset.json";
 import bijoy from "@/assets/bijoy.jpg.asset.json";
 import muhir from "@/assets/muhir.png.asset.json";
-import kidspareLogo from "@/assets/kidspare-logo.png.asset.json";
+import kidspareLogo from "@/assets/kidspare-logo-new.png.asset.json";
 import puzzleBook from "@/assets/puzzle-book.png.asset.json";
 
 export const Route = createFileRoute("/")({
