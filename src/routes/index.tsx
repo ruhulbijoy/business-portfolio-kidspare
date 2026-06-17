@@ -45,7 +45,7 @@ const NAV = [
   { id: "about", label: "আমাদের সম্পর্কে" },
   { id: "products", label: "আমাদের পণ্য" },
   { id: "skills", label: "শিশুর বিকাশ" },
-  { id: "founders", label: "কো-ফাউন্ডার&nbsp;" },
+  { id: "founders", label: "&nbsp;" },
   { id: "contact", label: "যোগাযোগ" },
 ];
 
@@ -452,7 +452,7 @@ const PRODUCTS = [
   {
     name: "খুদে বিজ্ঞানী সাইন্স এক্সপেরিমেন্ট কিট",
     image: stemKit.url,
-    description: "৬টি মজার বিজ্ঞানভিত্তিক প্রজেক্টের মাধ্যমে STEM শেখার হাতে-কলমে অভিজ্ঞতা।",
+    description: "৬টি মজার বিজ্ঞানভিত্তিক প্রজেক্টের মাধ্যমে সাইন্স এক্সপেরিমেন্ট শেখার হাতে-কলমে অভিজ্ঞতা।",
     experiments: [
       { name: "Walking Robot", img: walkingRobot.url },
       { name: "Solar Mars Robot", img: marsRobot.url },
@@ -474,7 +474,7 @@ const PRODUCTS = [
     status: "Launching Soon",
     image: puzzleBook.url,
     description:
-      "ছবি পাজল, সংখ্যা ধাঁধা, মেজ ধাঁধা ও শব্দ খেলা — বুদ্ধি, মজা আর শেখার অসাধারণ এক বই।",
+      "ছবি পাজল, সংখ্যা ধাঁধা, মেজ ধাঁধা ও শব্দ নিয়ে খেলা।\u00a0\n\u00a0বুদ্ধি, মজা আর শেখার অসাধারণ এক বই।",
   },
 ];
 
@@ -617,7 +617,7 @@ function Products() {
               </h3>
               <p className="mt-3 max-w-xl text-ink-soft">{PRODUCTS[3].description}</p>
               <div className="mt-5 flex flex-wrap gap-2">
-                {["ছবি পাজল", "সংখ্যা ধাঁধা", "মেজ ধাঁধা", "শব্দ খেলা"].map((b) => (
+                {["ছবি পাজল", "সংখ্যা ধাঁধা", "মেজ ধাঁধা", "শব্দের খেলা"].map((b) => (
                   <span
                     key={b}
                     className="rounded-full border border-border bg-background px-3 py-1.5 text-xs font-medium text-ink-soft"
@@ -702,7 +702,7 @@ function Founders() {
   return (
     <section id="founders" className="bg-primary-soft/40 py-24 md:py-32">
       <div className="mx-auto max-w-7xl px-4">
-        <SectionHeader eyebrow="টিম" title="কো-ফাউন্ডার&nbsp;" />
+        <SectionHeader eyebrow="টিম" title="&nbsp;" />
         <div className="mt-14 grid gap-6 md:grid-cols-2">
           {founders.map((f) => (
             <div
@@ -747,7 +747,7 @@ function BrandStatement() {
         <span className="font-display text-7xl text-accent">“</span>
         <p className="mt-2 font-display text-2xl font-semibold leading-snug text-ink sm:text-3xl md:text-4xl">
           KIDSPARE অর্থবহ, স্ক্রিন-ফ্রি গেম তৈরি করে যা শিশুদের মনোযোগ, বুদ্ধিমত্তা এবং আত্মবিশ্বাস
-          গড়ে তুলতে সাহায্য করে—একটি চিন্তাশীল খেলার মাধ্যমে।
+          গড়ে তুলতে সাহায্য করে...💛
         </p>
       </div>
     </section>
@@ -767,13 +767,13 @@ function Contact() {
               চলুন একসাথে শিশুদের জন্য আরও ভালো শেখার অভিজ্ঞতা তৈরি করি।
             </h2>
             <p className="mt-4 text-primary-soft/70">
-              পার্টনারশিপ, অর্ডার বা যেকোনো প্রশ্নে আমাদের সাথে যুক্ত হোন।
+              পার্টনারশিপ, অর্ডার বা যেকোনো প্রশ্নে আমাদের সাথে যোগাযোগ করুন
             </p>
           </div>
           <div className="space-y-4 md:col-span-6">
             {[
-              { l: "Phone", v: "+880 1XXX-XXXXXX", href: "tel:+880" },
-              { l: "Email", v: "hello@kidspare.com", href: "mailto:hello@kidspare.com" },
+              { l: "Phone", v: "+880 1568058563", href: "tel:+8801568058563" },
+              { l: "Email", v: "contact.kidspare@gmail.com", href: "mailto:contact.kidspare@gmail.com" },
               { l: "Facebook", v: "facebook.com/kidspare", href: "https://facebook.com/kidspare" },
             ].map((c) => (
               <a
